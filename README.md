@@ -919,6 +919,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2575-find-the-divisibility-array-of-a-string) |
+| [2579-count-total-number-of-colored-cells](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2579-count-total-number-of-colored-cells) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2965-find-missing-and-repeated-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2965-find-missing-and-repeated-values) |
