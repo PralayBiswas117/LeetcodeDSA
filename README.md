@@ -1671,6 +1671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1096-brace-expansion-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1959,6 +1960,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0301-remove-invalid-parentheses) |
 | [0679-24-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0679-24-game) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1096-brace-expansion-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3646-next-special-palindrome-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3646-next-special-palindrome-number) |
