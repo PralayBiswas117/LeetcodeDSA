@@ -1819,6 +1819,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3421-find-students-who-improved](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3421-find-students-who-improved) |
 | [3475-dna-pattern-recognition](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3475-dna-pattern-recognition) |
 | [3554-find-category-recommendation-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3554-find-category-recommendation-pairs) |
+| [3564-seasonal-sales-analysis](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3564-seasonal-sales-analysis) |
 ## Recursion
 |  |
 | ------- |
