@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2733-neither-minimum-nor-maximum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2747-count-zero-request-servers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2747-count-zero-request-servers) |
 | [2751-robot-collisions](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2751-robot-collisions) |
+| [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2784-check-if-array-is-good](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2784-check-if-array-is-good) |
@@ -948,6 +949,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2579-count-total-number-of-colored-cells](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2579-count-total-number-of-colored-cells) |
 | [2582-pass-the-pillow](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2582-pass-the-pillow) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
+| [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2965-find-missing-and-repeated-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2965-find-missing-and-repeated-values) |
@@ -1002,6 +1004,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1998-gcd-sort-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1998-gcd-sort-of-an-array) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
+| [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -2059,6 +2062,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2234-maximum-total-beauty-of-the-gardens) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3001-minimum-moves-to-capture-the-queen](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3001-minimum-moves-to-capture-the-queen) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
