@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2258-escape-the-spreading-fire](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2258-escape-the-spreading-fire) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
+| [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2463-minimum-total-distance-traveled](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2463-minimum-total-distance-traveled) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
+| [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [2540-minimum-common-value](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2540-minimum-common-value) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
@@ -2042,6 +2044,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0214-shortest-palindrome) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2223-sum-of-scores-of-built-strings) |
+| [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3934-smallest-unique-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3934-smallest-unique-subarray) |
 ## Hash Function
@@ -2051,6 +2054,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0214-shortest-palindrome) |
 | [0336-palindrome-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0336-palindrome-pairs) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2223-sum-of-scores-of-built-strings) |
+| [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [3034-number-of-subarrays-that-match-a-pattern-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3034-number-of-subarrays-that-match-a-pattern-i) |
 | [3934-smallest-unique-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3934-smallest-unique-subarray) |
 ## Topological Sort
@@ -2071,6 +2075,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2234-maximum-total-beauty-of-the-gardens) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [2763-sum-of-imbalance-numbers-of-all-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2763-sum-of-imbalance-numbers-of-all-subarrays) |
 | [2765-longest-alternating-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2765-longest-alternating-subarray) |
@@ -2169,6 +2174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0336-palindrome-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0336-palindrome-pairs) |
 | [0472-concatenated-words](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0472-concatenated-words) |
 | [2227-encrypt-and-decrypt-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2227-encrypt-and-decrypt-strings) |
+| [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3093-longest-common-suffix-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3093-longest-common-suffix-queries) |
 ## Game Theory
