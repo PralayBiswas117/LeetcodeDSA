@@ -698,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2255-count-prefixes-of-a-given-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2262-total-appeal-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2262-total-appeal-of-a-string) |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2409-count-days-spent-together](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2573-find-the-string-with-lcp](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2573-find-the-string-with-lcp) |
