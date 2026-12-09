@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2303-calculate-amount-paid-in-taxes](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2304-minimum-path-cost-in-a-grid) |
 | [2305-fair-distribution-of-cookies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2305-fair-distribution-of-cookies) |
+| [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2463-minimum-total-distance-traveled](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2463-minimum-total-distance-traveled) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -528,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2266-count-number-of-texts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2266-count-number-of-texts) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2301-match-substring-after-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2301-match-substring-after-replacement) |
+| [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2540-minimum-common-value](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2540-minimum-common-value) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
@@ -710,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2266-count-number-of-texts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2266-count-number-of-texts) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2301-match-substring-after-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2301-match-substring-after-replacement) |
+| [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2409-count-days-spent-together](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2573-find-the-string-with-lcp](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2573-find-the-string-with-lcp) |
@@ -1384,6 +1387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2305-fair-distribution-of-cookies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2305-fair-distribution-of-cookies) |
+| [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2568-minimum-impossible-or](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2568-minimum-impossible-or) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2572-count-the-number-of-square-free-subsets) |
@@ -2104,6 +2108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2234-maximum-total-beauty-of-the-gardens) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
+| [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [2763-sum-of-imbalance-numbers-of-all-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2763-sum-of-imbalance-numbers-of-all-subarrays) |
 | [2765-longest-alternating-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2765-longest-alternating-subarray) |
