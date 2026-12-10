@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2303-calculate-amount-paid-in-taxes) |
@@ -528,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2262-total-appeal-of-a-string) |
 | [2266-count-number-of-texts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2266-count-number-of-texts) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2295-replace-elements-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2301-match-substring-after-replacement) |
 | [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2540-minimum-common-value](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2540-minimum-common-value) |
@@ -1435,6 +1437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2257-count-unguarded-cells-in-the-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2295-replace-elements-in-an-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2553-separate-the-digits-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2582-pass-the-pillow](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2582-pass-the-pillow) |
