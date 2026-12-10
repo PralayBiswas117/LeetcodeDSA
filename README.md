@@ -713,6 +713,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2264-largest-3-same-digit-number-in-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2266-count-number-of-texts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2266-count-number-of-texts) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 | [2301-match-substring-after-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2301-match-substring-after-replacement) |
 | [2306-naming-a-company](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2306-naming-a-company) |
 | [2409-count-days-spent-together](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
@@ -1438,6 +1439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2295-replace-elements-in-an-array) |
+| [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2553-separate-the-digits-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2582-pass-the-pillow](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2582-pass-the-pillow) |
@@ -1960,6 +1962,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 | [2751-robot-collisions](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2751-robot-collisions) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
 | [3412-find-mirror-score-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3412-find-mirror-score-of-a-string) |
@@ -2012,6 +2015,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 ## Backtracking
 |  |
 | ------- |
@@ -2346,6 +2350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2069-walking-robot-simulation-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2069-walking-robot-simulation-ii) |
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
 | [2227-encrypt-and-decrypt-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2227-encrypt-and-decrypt-strings) |
+| [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 | [3408-design-task-manager](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3408-design-task-manager) |
 ## Randomized
 |  |
@@ -2589,6 +2594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0460-lfu-cache) |
+| [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 ## Pigeonhole Principle
 |  |
 | ------- |
