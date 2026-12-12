@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [3484-design-spreadsheet](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3484-design-spreadsheet) |
 | [3485-longest-common-prefix-of-k-strings-after-removal](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3485-longest-common-prefix-of-k-strings-after-removal) |
 | [3486-longest-special-path-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3486-longest-special-path-ii) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
@@ -567,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3412-find-mirror-score-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3412-find-mirror-score-of-a-string) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [3484-design-spreadsheet](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3484-design-spreadsheet) |
 | [3486-longest-special-path-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3486-longest-special-path-ii) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3488-closest-equal-element-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3488-closest-equal-element-queries) |
@@ -751,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3407-substring-matching-pattern](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3407-substring-matching-pattern) |
 | [3412-find-mirror-score-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3412-find-mirror-score-of-a-string) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3474-lexicographically-smallest-generated-string) |
+| [3484-design-spreadsheet](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3484-design-spreadsheet) |
 | [3485-longest-common-prefix-of-k-strings-after-removal](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3485-longest-common-prefix-of-k-strings-after-removal) |
 | [3498-reverse-degree-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -1857,6 +1860,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3363-find-the-maximum-number-of-fruits-collected](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3363-find-the-maximum-number-of-fruits-collected) |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3418-maximum-amount-of-money-robot-can-earn) |
+| [3484-design-spreadsheet](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3484-design-spreadsheet) |
 | [3546-equal-sum-grid-partition-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3546-equal-sum-grid-partition-i) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3548-equal-sum-grid-partition-ii) |
 | [3552-grid-teleportation-traversal](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3552-grid-teleportation-traversal) |
@@ -2370,6 +2374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2227-encrypt-and-decrypt-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2227-encrypt-and-decrypt-strings) |
 | [2296-design-a-text-editor](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2296-design-a-text-editor) |
 | [3408-design-task-manager](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3408-design-task-manager) |
+| [3484-design-spreadsheet](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3484-design-spreadsheet) |
 ## Randomized
 |  |
 | ------- |
