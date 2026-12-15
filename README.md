@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1994-the-number-of-good-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1994-the-number-of-good-subsets) |
 | [1995-count-special-quadruplets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1995-count-special-quadruplets) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+| [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
 | [1998-gcd-sort-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1998-gcd-sort-of-an-array) |
 | [2029-stone-game-ix](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2029-stone-game-ix) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
@@ -1584,6 +1585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [1931-painting-a-grid-with-three-different-colors](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1931-painting-a-grid-with-three-different-colors) |
 | [1994-the-number-of-good-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1994-the-number-of-good-subsets) |
+| [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
