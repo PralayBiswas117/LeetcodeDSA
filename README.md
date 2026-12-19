@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1932-merge-bsts-to-create-single-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -1137,6 +1138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1847-closest-room](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1847-closest-room) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2223-sum-of-scores-of-built-strings) |
@@ -2543,6 +2545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0334-increasing-triplet-subsequence) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 ## Tree
 |  |
 | ------- |
@@ -2768,6 +2771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0218-the-skyline-problem) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3161-block-placement-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3161-block-placement-queries) |
