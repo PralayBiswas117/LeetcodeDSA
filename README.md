@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2105-watering-plants-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2105-watering-plants-ii) |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2126-destroying-asteroids](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2126-destroying-asteroids) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
@@ -1028,6 +1029,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2029-stone-game-ix) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2081-sum-of-k-mirror-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2081-sum-of-k-mirror-numbers) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2266-count-number-of-texts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2266-count-number-of-texts) |
@@ -1287,6 +1289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2090-k-radius-subarray-averages](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2090-k-radius-subarray-averages) |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2747-count-zero-request-servers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2747-count-zero-request-servers) |
@@ -1425,6 +1428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2105-watering-plants-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2105-watering-plants-ii) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2234-maximum-total-beauty-of-the-gardens) |
@@ -1637,6 +1641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
 | [2262-total-appeal-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2262-total-appeal-of-a-string) |
 | [2266-count-number-of-texts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2266-count-number-of-texts) |
