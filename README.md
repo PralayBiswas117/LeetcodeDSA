@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2105-watering-plants-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2105-watering-plants-ii) |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2126-destroying-asteroids](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2126-destroying-asteroids) |
 | [2127-maximum-employees-to-be-invited-to-a-meeting](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2127-maximum-employees-to-be-invited-to-a-meeting) |
@@ -1149,6 +1150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
+| [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2234-maximum-total-beauty-of-the-gardens) |
@@ -2568,6 +2570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0334-increasing-triplet-subsequence) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
+| [2111-minimum-operations-to-make-the-array-k-increasing](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2111-minimum-operations-to-make-the-array-k-increasing) |
 ## Tree
 |  |
 | ------- |
