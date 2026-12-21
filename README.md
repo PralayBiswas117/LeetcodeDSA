@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2079-watering-plants](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2079-watering-plants) |
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
@@ -1810,6 +1811,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0685-redundant-connection-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0685-redundant-connection-ii) |
 | [1192-critical-connections-in-a-network](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1192-critical-connections-in-a-network) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2076-process-restricted-friend-requests) |
 | [2092-find-all-people-with-secret](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2092-find-all-people-with-secret) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -2189,6 +2191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0967-numbers-with-same-consecutive-differences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1096-brace-expansion-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1096-brace-expansion-ii) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2305-fair-distribution-of-cookies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2305-fair-distribution-of-cookies) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3646-next-special-palindrome-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3646-next-special-palindrome-number) |
