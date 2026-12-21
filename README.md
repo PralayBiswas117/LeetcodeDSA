@@ -552,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1993-operations-on-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1993-operations-on-tree) |
 | [1994-the-number-of-good-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1994-the-number-of-good-subsets) |
 | [1995-count-special-quadruplets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1995-count-special-quadruplets) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2094-finding-3-digit-even-numbers) |
@@ -749,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
