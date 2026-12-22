@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2733-neither-minimum-nor-maximum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2747-count-zero-request-servers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2747-count-zero-request-servers) |
@@ -1053,6 +1054,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2579-count-total-number-of-colored-cells](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2579-count-total-number-of-colored-cells) |
 | [2582-pass-the-pillow](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2582-pass-the-pillow) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -1110,6 +1112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1998-gcd-sort-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1998-gcd-sort-of-an-array) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2584-split-the-array-to-make-coprime-products](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2584-split-the-array-to-make-coprime-products) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2761-prime-pairs-with-target-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2761-prime-pairs-with-target-sum) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3312-sorted-gcd-pair-queries) |
@@ -2580,12 +2583,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 | [1998-gcd-sort-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1998-gcd-sort-of-an-array) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0149-max-points-on-a-line) |
 | [1201-ugly-number-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 | [1998-gcd-sort-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1998-gcd-sort-of-an-array) |
+| [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
