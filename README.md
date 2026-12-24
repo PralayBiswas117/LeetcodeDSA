@@ -988,6 +988,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0273-integer-to-english-words](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0273-integer-to-english-words) |
 | [0282-expression-add-operators](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0371-sum-of-two-integers) |
@@ -2230,6 +2231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2396-strictly-palindromic-number) |
 | [2568-minimum-impossible-or](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2568-minimum-impossible-or) |
