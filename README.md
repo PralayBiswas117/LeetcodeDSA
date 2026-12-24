@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0575-distribute-candies) |
 | [0587-erect-the-fence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0587-erect-the-fence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0679-24-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0679-24-game) |
 | [0682-baseball-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0682-baseball-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
@@ -1343,6 +1344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0324-wiggle-sort-ii) |
 | [0372-super-pow](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0372-super-pow) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0912-sort-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0932-beautiful-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -2098,6 +2100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0321-create-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0496-next-greater-element-i) |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0856-score-of-parentheses) |
@@ -2129,6 +2132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0316-remove-duplicate-letters) |
 | [0321-create-maximum-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0321-create-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0496-next-greater-element-i) |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0962-maximum-width-ramp](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0962-maximum-width-ramp) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -2638,6 +2642,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0337-house-robber-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0450-delete-node-in-a-bst) |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
@@ -2697,6 +2702,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0337-house-robber-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0450-delete-node-in-a-bst) |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0968-binary-tree-cameras) |
@@ -2957,4 +2963,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
