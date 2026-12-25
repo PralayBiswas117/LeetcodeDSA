@@ -1012,6 +1012,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0564-find-the-closest-palindrome](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0564-find-the-closest-palindrome) |
 | [0587-erect-the-fence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0587-erect-the-fence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0679-24-game) |
 | [0728-self-dividing-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0728-self-dividing-numbers) |
 | [0788-rotated-digits](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0788-rotated-digits) |
@@ -1500,6 +1501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0397-integer-replacement) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0868-binary-gap) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -1881,6 +1883,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0547-number-of-provinces) |
 | [0655-print-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0655-print-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0672-bulb-switcher-ii) |
 | [0685-redundant-connection-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0685-redundant-connection-ii) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0733-flood-fill) |
@@ -2338,6 +2341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0472-concatenated-words) |
 | [0547-number-of-provinces](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0547-number-of-provinces) |
 | [0655-print-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0655-print-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0672-bulb-switcher-ii) |
 | [0685-redundant-connection-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0685-redundant-connection-ii) |
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
