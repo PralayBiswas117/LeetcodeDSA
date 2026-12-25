@@ -529,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0567-permutation-in-string) |
 | [0575-distribute-candies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0575-distribute-candies) |
 | [0676-implement-magic-dictionary](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0677-map-sum-pairs) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0697-degree-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0697-degree-of-an-array) |
 | [0874-walking-robot-simulation](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0874-walking-robot-simulation) |
@@ -723,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0657-robot-return-to-origin) |
 | [0676-implement-magic-dictionary](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0677-map-sum-pairs) |
 | [0678-valid-parenthesis-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0680-valid-palindrome-ii) |
 | [0686-repeated-string-match](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0686-repeated-string-match) |
@@ -2398,6 +2400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0336-palindrome-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0336-palindrome-pairs) |
 | [0472-concatenated-words](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0472-concatenated-words) |
 | [0676-implement-magic-dictionary](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0677-map-sum-pairs) |
 | [2227-encrypt-and-decrypt-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2227-encrypt-and-decrypt-strings) |
 | [2261-k-divisible-elements-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2261-k-divisible-elements-subarrays) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -2535,6 +2538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0449-serialize-and-deserialize-bst) |
 | [0460-lfu-cache](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0460-lfu-cache) |
 | [0676-implement-magic-dictionary](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0677-map-sum-pairs) |
 | [0933-number-of-recent-calls](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1357-apply-discount-every-n-orders) |
