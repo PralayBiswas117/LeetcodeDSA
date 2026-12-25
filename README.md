@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0675-cut-off-trees-for-golf-event](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0675-cut-off-trees-for-golf-event) |
 | [0679-24-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0679-24-game) |
 | [0682-baseball-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0682-baseball-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
@@ -1368,6 +1369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0264-ugly-number-ii) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0451-sort-characters-by-frequency](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
+| [0675-cut-off-trees-for-golf-event](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0675-cut-off-trees-for-golf-event) |
 | [0912-sort-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0912-sort-an-array) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1354-construct-target-array-with-multiple-sums) |
@@ -1887,6 +1889,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0547-number-of-provinces) |
 | [0655-print-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0655-print-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0672-bulb-switcher-ii) |
+| [0675-cut-off-trees-for-golf-event](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0675-cut-off-trees-for-golf-event) |
 | [0685-redundant-connection-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0685-redundant-connection-ii) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0733-flood-fill) |
@@ -1962,6 +1965,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0463-island-perimeter](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0463-island-perimeter) |
+| [0675-cut-off-trees-for-golf-event](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0675-cut-off-trees-for-golf-event) |
 | [0733-flood-fill](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0835-image-overlap) |
