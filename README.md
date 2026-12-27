@@ -454,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
+| [3895-count-digit-appearances](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3934-smallest-unique-subarray) |
@@ -1119,6 +1120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
 | [3894-traffic-signal-color](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3895-count-digit-appearances) |
 ## Number Theory
 |  |
 | ------- |
