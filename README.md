@@ -456,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
 | [3895-count-digit-appearances](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3895-count-digit-appearances) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3897-maximum-value-of-concatenated-binary-segments](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3903-smallest-stable-index-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3934-smallest-unique-subarray) |
@@ -968,6 +969,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3897-maximum-value-of-concatenated-binary-segments](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
 |  |
@@ -1845,6 +1847,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3781-maximum-score-after-binary-swaps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3781-maximum-score-after-binary-swaps) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
+| [3897-maximum-value-of-concatenated-binary-segments](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Graph Theory
