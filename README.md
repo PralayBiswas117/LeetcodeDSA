@@ -455,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
 | [3895-count-digit-appearances](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3895-count-digit-appearances) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3903-smallest-stable-index-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3934-smallest-unique-subarray) |
@@ -966,6 +967,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
 |  |
@@ -1121,6 +1123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3886-sum-of-sortable-integers) |
 | [3894-traffic-signal-color](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3895-count-digit-appearances) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Number Theory
 |  |
 | ------- |
@@ -1144,6 +1147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3725-count-ways-to-choose-coprime-integers-from-rows](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3725-count-ways-to-choose-coprime-integers-from-rows) |
 | [3850-count-sequences-to-k](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3850-count-sequences-to-k) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Binary Search
 |  |
 | ------- |
@@ -1213,6 +1217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3620-network-recovery-pathways](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3620-network-recovery-pathways) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3934-smallest-unique-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3934-smallest-unique-subarray) |
 ## Combinatorics
 |  |
@@ -1492,6 +1497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Bit Manipulation
