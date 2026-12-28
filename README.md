@@ -1131,6 +1131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3895-count-digit-appearances) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3899-angles-of-a-triangle](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3899-angles-of-a-triangle) |
+| [3966-count-good-integers-in-a-range](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3966-count-good-integers-in-a-range) |
 ## Number Theory
 |  |
 | ------- |
@@ -1762,6 +1763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3965-finish-time-of-tasks-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3965-finish-time-of-tasks-i) |
+| [3966-count-good-integers-in-a-range](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3966-count-good-integers-in-a-range) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
 | [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4041-minimum-operations-to-form-subset-sum-ii) |
 ## Greedy
