@@ -473,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3965-finish-time-of-tasks-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3965-finish-time-of-tasks-i) |
+| [3975-filter-occupied-intervals](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3975-filter-occupied-intervals) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
 | [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4041-minimum-operations-to-form-subset-sum-ii) |
 ## Hash Table
@@ -975,6 +976,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3897-maximum-value-of-concatenated-binary-segments](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3897-maximum-value-of-concatenated-binary-segments) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3975-filter-occupied-intervals](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3975-filter-occupied-intervals) |
 ## Math
 |  |
 | ------- |
