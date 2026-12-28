@@ -471,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3943-number-of-pairs-after-increment](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3943-number-of-pairs-after-increment) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
 | [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4041-minimum-operations-to-form-subset-sum-ii) |
 ## Hash Table
@@ -1319,6 +1320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3904-smallest-stable-index-ii) |
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sliding Window
 |  |
 | ------- |
