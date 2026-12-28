@@ -472,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+| [3965-finish-time-of-tasks-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3965-finish-time-of-tasks-i) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
 | [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4041-minimum-operations-to-form-subset-sum-ii) |
 ## Hash Table
@@ -1760,6 +1761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3938-maximum-path-intersection-sum-in-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3938-maximum-path-intersection-sum-in-a-grid) |
 | [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3965-finish-time-of-tasks-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3965-finish-time-of-tasks-i) |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4040-minimum-operations-to-form-subset-sum-i) |
 | [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/4041-minimum-operations-to-form-subset-sum-ii) |
 ## Greedy
@@ -2421,6 +2423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3965-finish-time-of-tasks-i) |
 ## Trie
 |  |
 | ------- |
@@ -2722,6 +2725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3562-maximum-profit-from-trading-stocks-with-discounts) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3939-count-non-adjacent-subsets-in-a-rooted-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3939-count-non-adjacent-subsets-in-a-rooted-tree) |
+| [3965-finish-time-of-tasks-i](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3965-finish-time-of-tasks-i) |
 ## Binary Tree
 |  |
 | ------- |
