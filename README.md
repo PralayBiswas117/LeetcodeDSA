@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
 | [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2057-smallest-index-with-equal-value](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2057-smallest-index-with-equal-value) |
+| [2059-minimum-operations-to-convert-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2059-minimum-operations-to-convert-number) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
@@ -1974,6 +1975,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1970-last-day-where-you-can-still-cross](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1992-find-all-groups-of-farmland](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1992-find-all-groups-of-farmland) |
 | [1993-operations-on-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1993-operations-on-tree) |
+| [2059-minimum-operations-to-convert-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2059-minimum-operations-to-convert-number) |
 | [2092-find-all-people-with-secret](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2092-find-all-people-with-secret) |
 | [2258-escape-the-spreading-fire](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2258-escape-the-spreading-fire) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
