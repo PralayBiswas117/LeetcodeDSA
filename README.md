@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
@@ -929,6 +930,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1998-gcd-sort-of-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1998-gcd-sort-of-an-array) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2092-find-all-people-with-secret](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2092-find-all-people-with-secret) |
@@ -1205,6 +1207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1970-last-day-where-you-can-still-cross) |
+| [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
@@ -1421,6 +1424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1851-minimum-interval-to-include-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1882-process-tasks-using-servers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1882-process-tasks-using-servers) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2233-maximum-product-after-k-increments) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -1716,6 +1720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1931-painting-a-grid-with-three-different-colors](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1931-painting-a-grid-with-three-different-colors) |
 | [1994-the-number-of-good-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1994-the-number-of-good-subsets) |
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
+| [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2063-vowels-of-all-substrings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2063-vowels-of-all-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
