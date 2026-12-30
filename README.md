@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
+| [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
@@ -781,6 +782,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2063-vowels-of-all-substrings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2063-vowels-of-all-substrings) |
@@ -1208,6 +1210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
+| [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
 | [2080-range-frequency-queries](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2080-range-frequency-queries) |
@@ -1304,6 +1307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1871-jump-game-vii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1872-stone-game-viii) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2132-stamping-the-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2132-stamping-the-grid) |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2234-maximum-total-beauty-of-the-gardens) |
