@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
 | [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
+| [2057-smallest-index-with-equal-value](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2057-smallest-index-with-equal-value) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
