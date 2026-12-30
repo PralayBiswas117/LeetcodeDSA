@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2054-two-best-non-overlapping-events](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2054-two-best-non-overlapping-events) |
 | [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
+| [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2070-most-beautiful-item-for-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2070-most-beautiful-item-for-each-query) |
@@ -783,6 +784,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2055-plates-between-candles](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2055-plates-between-candles) |
+| [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2063-vowels-of-all-substrings](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2063-vowels-of-all-substrings) |
@@ -1609,6 +1611,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-design-parking-system](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1603-design-parking-system) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1914-cyclically-rotating-a-grid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1914-cyclically-rotating-a-grid) |
+| [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2069-walking-robot-simulation-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2069-walking-robot-simulation-ii) |
 | [2079-watering-plants](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2105-watering-plants-ii) |
@@ -2284,6 +2287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0967-numbers-with-same-consecutive-differences](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [1096-brace-expansion-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1096-brace-expansion-ii) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2305-fair-distribution-of-cookies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2305-fair-distribution-of-cookies) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3348-smallest-divisible-digit-product-ii) |
