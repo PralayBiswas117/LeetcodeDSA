@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1792-maximum-average-pass-ratio](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1792-maximum-average-pass-ratio) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1833-maximum-ice-cream-bars](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -1209,6 +1210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1847-closest-room](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1847-closest-room) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
@@ -1503,6 +1505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0969-pancake-sorting](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0969-pancake-sorting) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1861-rotating-the-box) |
@@ -2200,6 +2203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2104-sum-of-subarray-ranges](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -2223,6 +2227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0962-maximum-width-ramp](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0962-maximum-width-ramp) |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2104-sum-of-subarray-ranges](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3113-find-the-number-of-subarrays-where-boundary-elements-are-maximum) |
@@ -3073,4 +3078,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1793-maximum-score-of-a-good-subarray) |
 <!---LeetCode Topics End-->
