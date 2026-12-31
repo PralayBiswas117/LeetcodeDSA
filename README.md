@@ -1899,6 +1899,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0685-redundant-connection-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0685-redundant-connection-ii) |
 | [1192-critical-connections-in-a-network](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1192-critical-connections-in-a-network) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1791-find-center-of-star-graph) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2076-process-restricted-friend-requests) |
 | [2092-find-all-people-with-secret](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2092-find-all-people-with-secret) |
