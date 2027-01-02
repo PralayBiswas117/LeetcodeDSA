@@ -2220,6 +2220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0856-score-of-parentheses) |
 | [0895-maximum-frequency-stack](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0895-maximum-frequency-stack) |
+| [0897-increasing-order-search-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0897-increasing-order-search-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0962-maximum-width-ramp](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0962-maximum-width-ramp) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1003-check-if-word-is-valid-after-substitutions) |
@@ -2464,6 +2465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0733-flood-fill](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0733-flood-fill) |
+| [0897-increasing-order-search-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0897-increasing-order-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0968-binary-tree-cameras) |
 | [1192-critical-connections-in-a-network](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1192-critical-connections-in-a-network) |
@@ -2783,6 +2785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
 | [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
+| [0897-increasing-order-search-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0897-increasing-order-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -2845,6 +2848,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0655-print-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0655-print-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
+| [0897-increasing-order-search-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0897-increasing-order-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -2866,6 +2870,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0450-delete-node-in-a-bst) |
+| [0897-increasing-order-search-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0897-increasing-order-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1932-merge-bsts-to-create-single-bst) |
 ## Z Algorithm
