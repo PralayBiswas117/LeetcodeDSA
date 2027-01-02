@@ -1724,6 +1724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0788-rotated-digits) |
 | [0818-race-car](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0818-race-car) |
 | [0877-stone-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0877-stone-game) |
+| [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0940-distinct-subsequences-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0940-distinct-subsequences-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0960-delete-columns-to-make-sorted-iii) |
 | [0964-least-operators-to-express-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0964-least-operators-to-express-number) |
@@ -1950,6 +1951,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0509-fibonacci-number) |
 | [0546-remove-boxes](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0546-remove-boxes) |
+| [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0964-least-operators-to-express-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0964-least-operators-to-express-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1575-count-all-possible-routes](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1575-count-all-possible-routes) |
@@ -2174,6 +2176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0509-fibonacci-number) |
+| [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/3566-partition-array-into-two-equal-product-subsets) |
@@ -2774,6 +2777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0655-print-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0655-print-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0690-employee-importance) |
+| [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -2835,6 +2839,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0654-maximum-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0654-maximum-binary-tree) |
 | [0655-print-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0655-print-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0687-longest-univalue-path) |
+| [0894-all-possible-full-binary-trees](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0965-univalued-binary-tree) |
 | [0968-binary-tree-cameras](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0968-binary-tree-cameras) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
