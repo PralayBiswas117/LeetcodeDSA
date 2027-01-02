@@ -764,6 +764,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0686-repeated-string-match) |
 | [0745-prefix-and-suffix-search](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0745-prefix-and-suffix-search) |
 | [0856-score-of-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0856-score-of-parentheses) |
+| [0899-orderly-queue](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0899-orderly-queue) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0940-distinct-subsequences-ii) |
 | [0960-delete-columns-to-make-sorted-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0960-delete-columns-to-make-sorted-iii) |
@@ -916,6 +917,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0888-fair-candy-swap](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0888-fair-candy-swap) |
+| [0899-orderly-queue](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0899-orderly-queue) |
 | [0912-sort-an-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0912-sort-an-array) |
 | [0969-pancake-sorting](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0969-pancake-sorting) |
 | [1096-brace-expansion-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1096-brace-expansion-ii) |
@@ -1076,6 +1078,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0877-stone-game) |
+| [0899-orderly-queue](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0899-orderly-queue) |
 | [0932-beautiful-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0932-beautiful-array) |
 | [0963-minimum-area-rectangle-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0963-minimum-area-rectangle-ii) |
 | [0964-least-operators-to-express-number](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0964-least-operators-to-express-number) |
@@ -3129,4 +3132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0279-perfect-squares) |
+## Lexicographically Minimal String Rotation
+|  |
+| ------- |
+| [0899-orderly-queue](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0899-orderly-queue) |
 <!---LeetCode Topics End-->
