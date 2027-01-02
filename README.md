@@ -561,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0745-prefix-and-suffix-search](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0745-prefix-and-suffix-search) |
 | [0874-walking-robot-simulation](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0874-walking-robot-simulation) |
 | [0888-fair-candy-swap](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0888-fair-candy-swap) |
+| [0895-maximum-frequency-stack](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0895-maximum-frequency-stack) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0963-minimum-area-rectangle-ii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0963-minimum-area-rectangle-ii) |
 | [0966-vowel-spellchecker](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0966-vowel-spellchecker) |
@@ -2217,6 +2218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0856-score-of-parentheses) |
+| [0895-maximum-frequency-stack](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0895-maximum-frequency-stack) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0962-maximum-width-ramp](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0962-maximum-width-ramp) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1003-check-if-word-is-valid-after-substitutions) |
@@ -2614,6 +2616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0220-contains-duplicate-iii) |
+| [0895-maximum-frequency-stack](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0895-maximum-frequency-stack) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1847-closest-room](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1847-closest-room) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -2645,6 +2648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0676-implement-magic-dictionary](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0677-map-sum-pairs) |
 | [0745-prefix-and-suffix-search](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0745-prefix-and-suffix-search) |
+| [0895-maximum-frequency-stack](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0895-maximum-frequency-stack) |
 | [0933-number-of-recent-calls](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/PralayBiswas117/LeetcodeDSA/tree/master/1357-apply-discount-every-n-orders) |
